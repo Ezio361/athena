@@ -1,5 +1,9 @@
 ![](https://p.ipic.vip/nehecz.jpg)
 
+### H5 游戏《金币冲刺》
+
+竖屏跑酷小游戏在 [`h5-game/`](./h5-game/) 目录，可本地试玩，并预留了 H5 游戏平台的横幅、插屏和激励视频广告位。说明见 [`h5-game/README.md`](./h5-game/README.md)。
+
 <p align="center">
   <a href="#"><img src="https://img.shields.io/badge/Author-3y-orange.svg" alt="作者"></a>
   <a href="https://gitee.com/zhongfucheng/athena"><img src="https://gitee.com/zhongfucheng/athena/badge/star.svg?theme=dark" alt="gitee Starts"></a>
